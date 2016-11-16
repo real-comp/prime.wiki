@@ -1,0 +1,2 @@
+Welcome to the prime wiki!
+
